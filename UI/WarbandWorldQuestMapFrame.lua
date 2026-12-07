@@ -478,6 +478,7 @@ end
 WarbandWorldQuestTabButtonMixin = CreateFromMixins(SidePanelTabButtonMixin)
 
 function WarbandWorldQuestTabButtonMixin:OnLoad()
+	SidePanelTabButtonMixin.OnLoad(self)
 	self.Icon:SetTexture(format("Interface/AddOns/%s/UI/Icon.blp", addonName))
 	self.Icon:SetSize(24, 24)
 
